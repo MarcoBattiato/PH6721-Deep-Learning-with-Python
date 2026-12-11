@@ -176,15 +176,23 @@ The material is kept, unpublished, at `discarded/04A-Discarded-GiniVsEntropy.ipy
 |---|---|---|
 | H1 | `04A` | Decision trees: recursive partitioning, impurity, information gain, pruning |
 | H2 | `04B` | Random forests: bagging, ensembles, feature importance and its pitfalls; **extremely randomised trees as a two-line corollary of the decorrelation argument** |
-| H3 | `04C` | Gradient boosting; XGBoost; when boosting beats deep learning on tabular scientific data. **Use `HistGradientBoostingClassifier` as the primary demo** — LightGBM's algorithm, in the Colab base image, and it handles NaNs and categorical columns natively. **Partial dependence and ICE** (one `PartialDependenceDisplay` call), and **SHAP named** if not taught |
+| H3 | `04C` | Gradient boosting; XGBoost; when boosting beats deep learning on tabular scientific data. **Use `HistGradientBoostingClassifier` as the primary demo** — LightGBM's algorithm, in the Colab base image, and it handles NaNs and categorical columns natively |
 
 > `04C`'s headline claim — *when boosting beats deep learning on tabular data* — is a genuine
 > strength of this course and is made by none of the reference texts. Anchor it to Grinsztajn,
 > Oyallon & Varoquaux (NeurIPS 2022) and Shwartz-Ziv & Armon (2022), or it reads as folklore.
 >
 > `04B` §7 demolishes impurity importance and half-demolishes permutation importance, leaving the
-> student with a *ranking* and no way to ask **how** a feature acts. That is what partial dependence
-> is for, and it is one call.
+> student with a *ranking* and no way to ask **how** a feature acts. Partial dependence and ICE were
+> written for that gap and **removed from `04C` on 2026-12-11**. Neither is OBTL content — the
+> binding checklist asks only for *gradient boosting* in this hour — and the section had become the
+> notebook's least legible: a model-agnostic interpretability lesson inside a notebook on boosting,
+> its argument interrupted by a second dataset and by a repeat of §5's forest-versus-boosting
+> contest. That contest and its table are now `04C` §5.2, where the question belongs.
+>
+> Two consequences are deliberate and open. **`04B` §7's gap is left open**: the course establishes
+> that importance rankings mislead and offers no successor, which `X1` still assumes it has.
+> **SHAP is no longer named anywhere in the course** — it was named only in the removed section.
 
 **Status: `04A`, `04B` and `04C` built.**
 
